@@ -4,6 +4,8 @@
 
 Tokyo International University · Expected graduation: August 2027 · Tokyo, Japan
 
+[**Explore my interactive portfolio**](https://sarafahmida.github.io/) · 7 projects · 38 verified technologies · English / 日本語
+
 ## About me
 
 I am a Digital Business & Innovation student with an interest in building useful software at the intersection of technology, business and human needs. My projects explore AI-assisted applications, web development, data analysis and practical problem-solving.
