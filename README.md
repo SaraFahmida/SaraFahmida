@@ -1,23 +1,29 @@
-# Hi, I'm Shara Fahamida Islam 👋
+# Shara Fahmida Islam
 
-I'm a Digital Business & Innovation student at Tokyo International University, graduating in August 2027.
+Digital Business & Innovation student at Tokyo International University, expecting to graduate in August 2027.
 
-I enjoy turning ideas into practical applications, especially projects that combine AI, business, travel, and language learning. I'm seeking opportunities to apply my technical skills, creativity, and experience working with people.
+I build practical applications that connect technology, business, and the needs of users. My interests include AI-assisted software development, data analysis, and creating tools that solve real-world problems.
 
-## Projects I'm preparing to share
+## Featured projects
 
-- **AI Travel Planner** — A web application that generates personalized travel itineraries using Flask and an AI API.
-- **Interview Universe** — A Streamlit application for interview practice using CVs, job descriptions, and different interviewer personas.
-- **Japanese Detective Mystery Game** — An interactive project combining Japanese language learning with storytelling and puzzles.
+| Project | Overview | Technologies |
+| --- | --- | --- |
+| [AI Travel Planner / RoamReady](https://github.com/SaraFahmida/ai-travel-planner) | Weather-aware itinerary planning with reversible alternative activities, an interactive sample, and optional AI-generated plans. Includes the original Flask prototype. | React, TypeScript, Express, Python, Flask |
+| [Interview Universe](https://github.com/SaraFahmida/interview-universe) | Résumé and job-description analysis, tailored content suggestions, mock interviews, and structured practice feedback. | Python, Streamlit, OpenRouter |
+| [Tokyo Language Detective](https://github.com/SaraFahmida/tokyo-language-detective) | Five interactive detective mysteries designed to help intermediate learners practise Japanese vocabulary, grammar, and reading. | HTML, CSS, JavaScript |
+| [Haul-E](https://github.com/SaraFahmida/haul-e) | Meal planning, grocery and kitchen inventory management, a retrieval-augmented Gemini assistant, and source-based nutrition estimates. | React, TypeScript, Express, Gemini API |
 
-## Technical experience
+The repositories include source code, setup instructions, feature descriptions, and relevant verification notes. These university and personal projects were developed with AI-assisted coding.
 
-Python · Flask · Streamlit · HTML · CSS · JavaScript · pandas · NumPy · scikit-learn
+## Technical skills
 
-## Beyond coding
+- **Programming:** Python, JavaScript, TypeScript, HTML, CSS
+- **Frameworks and tools:** Flask, Streamlit, React, Express, Vite, Git
+- **Data and AI:** pandas, NumPy, scikit-learn, AI API integration, retrieval-augmented generation
 
-My experience in English teaching, customer service, and tourism has strengthened my communication, adaptability, and problem-solving skills.
+## About me
+
+My experience in English teaching, customer service, and inbound tourism has strengthened my communication, adaptability, and problem-solving skills.
 
 - Based in Tokyo, Japan
-- Passed JLPT N2
-- Studying Digital Business & Innovation
+- JLPT N2 certified
