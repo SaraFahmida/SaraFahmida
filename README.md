@@ -9,7 +9,7 @@ I build practical applications that connect technology, business, and the needs 
 | Project | Overview | Technologies |
 | --- | --- | --- |
 | [AI Travel Planner / RoamReady](https://github.com/SaraFahmida/ai-travel-planner) · [Live demo](https://roamready-shara.convivialfoxglove2.chatgpt.site) | Weather-aware itinerary planning with reversible alternative activities, an interactive sample, and optional AI-generated plans. Includes the original Flask prototype. | React, TypeScript, Express, Python, Flask |
-| [Interview Universe](https://github.com/SaraFahmida/interview-universe) | Résumé and job-description analysis, tailored content suggestions, mock interviews, and structured practice feedback. | Python, Streamlit, OpenRouter |
+| [Interview Universe](https://github.com/SaraFahmida/interview-universe) · [Live browser demo](https://interview-universe-shara.convivialfoxglove2.chatgpt.site) | Résumé and job-description analysis, tailored content suggestions, mock interviews, and structured practice feedback. | Python, Streamlit, OpenRouter |
 | [Tokyo Language Detective](https://github.com/SaraFahmida/tokyo-language-detective) · [Live demo](https://tokyo-language-detective-shara.convivialfoxglove2.chatgpt.site) | Five interactive detective mysteries designed to help intermediate learners practise Japanese vocabulary, grammar, and reading. | HTML, CSS, JavaScript |
 | [Haul-E](https://github.com/SaraFahmida/haul-e) · [Live demo](https://haul-e-shara.convivialfoxglove2.chatgpt.site) | Meal planning, grocery and kitchen inventory management, a retrieval-augmented Gemini assistant, and source-based nutrition estimates. | React, TypeScript, Express, Gemini API |
 
